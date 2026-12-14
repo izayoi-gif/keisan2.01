@@ -54,13 +54,13 @@ h1 {
 .equation {
   position: relative;
   min-width: 0;
-  min-height: 38px;
+  min-height: 46px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 3px 18px;
+  padding: 28px 56px;
   font-family: Georgia, serif;
-  font-size: 158px;
+  font-size: 358px;
   white-space: nowrap;
 }
 
