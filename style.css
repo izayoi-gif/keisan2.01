@@ -200,17 +200,17 @@ button:disabled {
   }
 
   h1 {
-    margin-bottom: 14px;
+    margin-bottom: 141px;
   }
 
   .instructions {
-    font-size: 29px;
+    font-size: 59px;
     margin-bottom: 23px;
-    padding: 7px 9px;
+    padding: 39px 27px;
   }
 
   .question-list {
-    gap: 13px;
+    gap: 27px;
   }
 
   .question-row {
@@ -218,8 +218,8 @@ button:disabled {
   }
 
   .equation {
-    min-height: 45px;
-    font-size: 20px;
+    min-height: 85px;
+    font-size: 40px;
   }
 
   .answer-area {
