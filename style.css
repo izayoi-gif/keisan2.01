@@ -39,7 +39,7 @@ h1 {
 .question-list {
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 15px;
 }
 
 .question-row {
@@ -203,7 +203,7 @@ button:disabled {
   }
 
   .instructions {
-    font-size: 13px;
+    font-size: 18px;
     margin-bottom: 23px;
     padding: 7px 9px;
   }
@@ -227,17 +227,17 @@ button:disabled {
   }
 
   .answer {
-    height: 30px;
+    height: 50px;
   }
 
   .buttons {
-    margin-top: 38px;
+    margin-top: 50px;
   }
 
   button {
-    min-width: 76px;
+    min-width: 81px;
     padding: 7px 10px;
-    font-size: 16px;
+    font-size: 20px;
   }
 
   .result-title {
@@ -257,17 +257,17 @@ h1 {
 /* サブタイトル */
 h2 {
   font-family: "Yu Gothic", "Meiryo", sans-serif;
-  font-weight: 700;
+  font-weight: 1000;
 }
 
 /* 説明文 */
 p {
   font-family: "Yu Mincho", "MS Mincho", serif;
-  font-weight: 400;
+  font-weight: 600;
 }
 
 /* 数式 */
 .equation {
   font-family: "Yu Mincho", "MS Mincho", serif;
-  font-weight: 400;
+  font-weight: 200;
 }
